@@ -111,8 +111,10 @@ new class extends Component {
 
         <div class="md:col-span-4">
             {{-- wire:loading.attr="disabled": evita registrar dos veces con doble clic --}}
+            {{-- @can('es-almacenista') --}}
             <button type="submit" wire:loading.attr="disabled"
                 class="rounded bg-blue-700 px-4 py-2 text-white hover:bg-blue-800 disabled:opacity-50">Registrar</button>
+            {{-- @endcan --}}
         </div>
     </form>
 </div>

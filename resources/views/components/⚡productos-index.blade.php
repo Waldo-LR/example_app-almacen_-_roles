@@ -137,6 +137,8 @@ new class extends Component {
                         @can('es-admin')
                             <button wire:click="$dispatch('editar-producto', { id: {{ $producto->id }} })"
                                 class="text-blue-700 hover:underline">Editar</button>
+                        @endcan
+                        @can('es-admin')
                             <button wire:confirm="¿Eliminar?"
                                 wire:click="eliminar({{ $producto->id }})"
                                 class="text-red-700 hover:underline">Eliminar</button>
