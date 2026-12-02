@@ -11,7 +11,6 @@ new class extends Component
 @section('contenido')
 
 {{-- Matriz de roles: crear o editar productos solo admin --}}
-@section('form')
 @can('es-admin')
     @livewire('productos-form')
 @endcan
